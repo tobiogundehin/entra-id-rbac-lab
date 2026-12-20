@@ -8,5 +8,5 @@ Azure Entra ID Lab to practice typical IAM workflows
 - **RBAC Assignment:** Assigned the standard **Reader** RBAC role to the security group at the resource group level to enforce least-privilege access while keeping permissions scalable as the environment grows.
 - ![RBAC Assignment](images/reader-rbac-role-assignment.png)
 - **MFA & Validation:** Enabled a **Temporary Access Pass (TAP)** to satisfy MFA requirements and sign in without registering a phone or authenticator app. Verified least-privilege enforcement by attempting to create a new resource group—the action was blocked as expected, leaving the user with read-only visibility.
-- ![Least Privilege Verification ](images/least-privilege-verification.pdf)
+- ![Least Privilege Verification ](images/least-privilege-verification.tiff)
 - **Cleanup:** Deleted the test storage account, resource group, and lab identities after validation to avoid unnecessary Azure spend and keep the tenant tidy.a
